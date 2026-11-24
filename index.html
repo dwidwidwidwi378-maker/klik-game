@@ -1,0 +1,36 @@
+ <html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"></meta>
+    <title>Jangan pernah pencet tombol hijau</title>
+  </head>
+    <body>
+      <h1 style="color : red; text-align: center; font-size: 40px">KLIK GAME</h1>
+      <b style="background-color : green; color: red; font-size: 20px">percayalah anda akan menyesal</b>
+      <br>
+      <b style="color: red; font-size: 20px;">JANGAN DIBUKA!</b>
+      <br>
+      <i style="color: red;font-size: 20px;">BERBAHAYA BUAT ANDA!</i>
+      
+      <p id="hasil" style="color: red; font-size: 30px; margin-top: -8px;"></p>
+      <center>
+      <div>
+      
+      <p id="skor" style="font-size: 55px; text-align: center; margin-top: -20x;">Skor: 0</p>
+      
+      <button style="background-color: black; color: white; font-size: 80px; text-align: center; margin-top: -10px; touch-action: manipulation;" onclick="
+         let angka = document.getElementById('skor').innerHTML; 
+         let skorsekarang = parseInt(angka.replace('Skor: ', ''));
+         skorsekarang = skorsekarang + 1; 
+         document.getElementById('skor').innerHTML = 'Skor: ' + skorsekarang;">KLIK</button>
+      </center>
+      </div>
+      
+      <button style="background-color: green; 
+      color: white; 
+      margin-top: -245px; 
+      font-size: 20px;" onclick="document.getElementById('hasil').innerHTML = 'MUKE LU KAYAK ANJING'">pencet dong</button>
+      
+      <p id="result" style="color: green; text-align: center; font-size: 10px;"></p>
+      <button style="background-color: green; color: black; text-align: center; margin-top: 2px" onclick="document.getElementById('result').innerHTML = 'RIANG'">aduuuhhh!</button>
+    </body>
+</html>
